@@ -17,7 +17,7 @@ gradle test
 
 Sometimes a test won't pass, and you don't understand why. In these situations, it can be helpful to run the code without testing it.
 Perhaps you want to add print statements to the code that output the values of variables for the sake of troubleshooting. There is a
-`main` method inside of the class `CustomStringMain.java` that is empty. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
+`main` method inside of the class `StackMain.java` that is empty. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
 ```
 bash run.bash
 ```
