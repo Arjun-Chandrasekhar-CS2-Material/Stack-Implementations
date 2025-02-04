@@ -1,13 +1,10 @@
-# Template repository
+# Stacks
 
-This is a template from which to create new CS2 assignment repositories. When you create one follow the following checklist:
-
-- [ ] Update the jar attribute in `build.gradle` to use the correct main file, and rename the jar output
-- [ ] Insert the correct jar file name in `run.bash`
+For this lab you will be implementing the Stack ADT using an array-based implementation and a linked implementation.
 
 ## Code to Write
 
-Fill this in
+Fill in `ArrayStack.java` and `LinkedStack.java`
 
 ## Unit Testing
 
